@@ -16,7 +16,8 @@ Open this folder in Android Studio (recent version with Android Gradle Plugin 8.
 
 The APK will be created under `app/build/outputs/apk/debug/`.
 
-## Enable on Samsung Galaxy Tab A9
+## Enable on Android Tablets
+
 
 1. Install the debug APK.
 2. Open Midnight Clock and choose one of the five themes.
